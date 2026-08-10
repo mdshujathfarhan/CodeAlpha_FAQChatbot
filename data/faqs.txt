@@ -1,0 +1,29 @@
+What are your working hours?|Our working hours are Monday to Friday, 9 AM to 6 PM.
+what are your timings?|Our working hours are Monday to Friday, 9 AM to 6 PM.
+who is farhan?|farhan is b.tech graduate.
+When does your office open?|Our office is open from 9 AM to 6 PM, Monday to Friday.
+When do you work?|We work Monday to Friday, from 9 AM to 6 PM.
+How can I contact support?|You can contact our support team through email.
+How do I get help?|You can contact our support team through email.
+Where are you located?|Our office is located in Hyderabad.
+Where is your office?|Our office is located in Hyderabad.
+What is your office address?|Our office is located in Hyderabad.
+How can I reset my password?|You can reset your password by clicking the Forgot Password option.
+I forgot my password|You can reset your password by clicking the Forgot Password option.
+How do I change my password?|You can change your password from your account settings.
+What services do you provide?|We provide software development, AI and data analytics services.
+What services do you offer?|We provide software development, AI and data analytics services.
+What does your company do?|We provide software development, AI and data analytics services.
+How can I create an account?|You can create an account by clicking the Sign Up button.
+How do I register?|You can create an account by clicking the Sign Up button.
+How can I delete my account?|You can delete your account from your account settings.
+How do I remove my account?|You can delete your account from your account settings.
+Do you provide internships?|Yes, we provide internship opportunities for students.
+Do you offer internships?|Yes, we provide internship opportunities for students.
+Are internships available?|Yes, internship opportunities are available for students.
+How can I apply for an internship?|You can apply for internships through our official careers page.
+Where can I apply for an internship?|You can apply for internships through our official careers page.
+How can I contact customer service?|You can contact customer service through email or phone.
+How do I contact customer service?|You can contact customer service through email or phone.
+Do you provide technical support?|Yes, our support team can help with technical issues.
+Can students apply for internships?|Yes, students can apply for our internship opportunities.
